@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "savedAt": 1796115701263,
+  "savedAt": 1796116003656,
   "savedBy": "poller:local",
   "accounts": [
     {
@@ -414,15 +414,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 59,
-          "resetsAt": "2026-12-02T05:59:58.999061+00:00"
+          "resetsAt": "2026-12-02T05:59:58.775806+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-02T05:59:59.999220+00:00"
+          "resetsAt": "2026-12-02T05:59:59.775966+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_015uGP22xVJ5XkUe485ZTFhF": 610,
         "https://claude.ai/cowork/cse_01WikhQJXhwwwaXpU2Rk122p": 360,
@@ -481,6 +481,24 @@
       "notes": "",
       "sessions": [
         {
+          "t": "פסיכו משולב - ספר 06 אלגברה",
+          "u": "https://claude.ai/chat/343f4fb4-9d30-4ea7-800e-59b8f096e15f",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-01T09:01:11.558867Z",
+          "c": "2026-12-01T08:08:06.008642Z",
+          "wm": 15
+        },
+        {
+          "t": "פסיכו משולב - ספר 08 גיאומטריה",
+          "u": "https://claude.ai/chat/590fd40d-dbfe-4591-b879-358801234469",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-01T08:59:34.461166Z",
+          "c": "2026-12-01T08:07:46.705400Z",
+          "wm": 15
+        },
+        {
           "t": "Psycho integrated book 07 issues",
           "u": "https://claude.ai/chat/f908bdfa-27b5-48e8-87d7-87accbffee0f",
           "st": "active",
@@ -488,24 +506,6 @@
           "ev": "2026-12-01T08:55:50.280587Z",
           "c": "2026-12-01T08:07:56.301050Z",
           "wm": 20
-        },
-        {
-          "t": "פסיכו משולב - ספר 08 גיאומטריה",
-          "u": "https://claude.ai/chat/590fd40d-dbfe-4591-b879-358801234469",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-01T08:50:59.339947Z",
-          "c": "2026-12-01T08:07:46.705400Z",
-          "wm": 10
-        },
-        {
-          "t": "פסיכו משולב - ספר 06 אלגברה",
-          "u": "https://claude.ai/chat/343f4fb4-9d30-4ea7-800e-59b8f096e15f",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-01T08:49:57.272678Z",
-          "c": "2026-12-01T08:08:06.008642Z",
-          "wm": 10
         },
         {
           "t": "סרטון דף הבית לפסיכו",
@@ -845,16 +845,16 @@
       "usage": {
         "session": null,
         "weeklyAll": {
-          "pct": 10,
-          "resetsAt": "2026-12-01T19:00:00.407972+00:00"
+          "pct": 16,
+          "resetsAt": "2026-12-01T19:00:00.318605+00:00"
         },
         "weeklyFable": {
-          "pct": 6,
-          "resetsAt": "2026-12-01T19:00:00.408200+00:00"
+          "pct": 12,
+          "resetsAt": "2026-12-01T19:00:00.318736+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01FGzwJWMkeh45swHYuRR5i2": 170,
         "https://claude.ai/cowork/cse_017XocR2xy7g1yKNgMgf7bMm": 365,
@@ -902,9 +902,9 @@
         "https://claude.ai/chat/6abff236-4a7e-4131-be2c-cc168e373e57": 5,
         "https://claude.ai/chat/e10bbf69-598a-48c4-a89c-91771c6773f2": 115,
         "https://claude.ai/chat/a1f9b6ff-093c-4b16-9858-bb270c981620": 20,
-        "https://claude.ai/chat/343f4fb4-9d30-4ea7-800e-59b8f096e15f": 10,
+        "https://claude.ai/chat/343f4fb4-9d30-4ea7-800e-59b8f096e15f": 15,
         "https://claude.ai/chat/f908bdfa-27b5-48e8-87d7-87accbffee0f": 20,
-        "https://claude.ai/chat/590fd40d-dbfe-4591-b879-358801234469": 10,
+        "https://claude.ai/chat/590fd40d-dbfe-4591-b879-358801234469": 15,
         "https://claude.ai/chat/0feb4304-8bc4-42c1-a2ab-210c32dd5e6d": 5
       }
     },
@@ -918,15 +918,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 70,
-          "resetsAt": "2026-12-04T00:00:00.666754+00:00"
+          "resetsAt": "2026-12-04T00:00:00.206938+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-03T23:59:59.666958+00:00"
+          "resetsAt": "2026-12-04T00:00:00.207114+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01DQjDob4F5LdU6JzShT6XuK": 145,
         "https://claude.ai/cowork/cse_01KnUFDWC9KPqQbqavtdfDtM": 25,
@@ -964,15 +964,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 1,
-          "resetsAt": "2026-12-06T04:00:00.279710+00:00"
+          "resetsAt": "2026-12-06T04:00:00.213482+00:00"
         },
         "weeklyFable": {
           "pct": 0,
           "resetsAt": "2026-12-06T04:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Ro4izbmWZDN8T5MTTrQMbJ": 231,
         "https://claude.ai/cowork/cse_01GgqzJ1vk5oaB3BFnTLSQsS": 40,
@@ -1195,15 +1195,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 85,
-          "resetsAt": "2026-12-01T11:59:59.532892+00:00"
+          "resetsAt": "2026-12-01T12:00:00.157438+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-01T11:59:59.533040+00:00"
+          "resetsAt": "2026-12-01T12:00:00.157605+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Az2nBjXGZujmMkA67FamCU": 410,
         "https://claude.ai/cowork/cse_01TLesX6QsoP8Y5nNsosNvew": 25,
@@ -1282,9 +1282,9 @@
           "u": "https://claude.ai/chat/e3b32a5d-f787-44a2-a55e-ba144d3a4dcf",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-01T08:57:35.106253Z",
+          "ev": "2026-12-01T09:01:19.737780Z",
           "c": "2026-11-16T10:58:40.034405Z",
-          "wm": 1181
+          "wm": 1186
         },
         {
           "t": "Psycho blog articles project",
@@ -1655,16 +1655,16 @@
       "usage": {
         "session": null,
         "weeklyAll": {
-          "pct": 12,
-          "resetsAt": "2026-12-07T03:00:00.752731+00:00"
+          "pct": 13,
+          "resetsAt": "2026-12-07T03:00:00.194733+00:00"
         },
         "weeklyFable": {
-          "pct": 23,
-          "resetsAt": "2026-12-07T03:00:00.752943+00:00"
+          "pct": 24,
+          "resetsAt": "2026-12-07T03:00:00.194950+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_012sMVj1MfrSYVpvrTLDt773": 225,
         "https://claude.ai/cowork/cse_015b6tJ1GJqSXWDeaZytucXe": 10,
@@ -1748,7 +1748,7 @@
         "https://claude.ai/cowork/cse_01MR4CYzBAV1RaKkrrQqYpkv": 300,
         "https://claude.ai/cowork/cse_01MR4CYzipyZ7hsPuiUAQFTz": 45,
         "https://claude.ai/cowork/cse_01MR4CZ36PKuEpjVRGjoWQcE": 5,
-        "https://claude.ai/chat/e3b32a5d-f787-44a2-a55e-ba144d3a4dcf": 1181
+        "https://claude.ai/chat/e3b32a5d-f787-44a2-a55e-ba144d3a4dcf": 1186
       }
     },
     {
@@ -1846,15 +1846,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 56,
-          "resetsAt": "2026-12-06T01:00:00.206491+00:00"
+          "resetsAt": "2026-12-06T01:00:00.312112+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-06T01:00:00.206710+00:00"
+          "resetsAt": "2026-12-06T01:00:00.312293+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01NsNk8AYShhiM6QVBLCQ9vK": 70,
         "https://claude.ai/cowork/cse_018bchSLS1JtBnd6WvPMJdCy": 605,
@@ -2057,16 +2057,16 @@
       "usage": {
         "session": null,
         "weeklyAll": {
-          "pct": 76,
-          "resetsAt": "2026-12-01T09:00:00.133112+00:00"
+          "pct": 0,
+          "resetsAt": "2026-12-08T09:00:00+00:00"
         },
         "weeklyFable": {
-          "pct": 100,
-          "resetsAt": "2026-12-01T09:00:00.133237+00:00"
+          "pct": 0,
+          "resetsAt": "2026-12-08T09:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Dg4aaAG8CUzq2MVVL3nyEd": 75,
         "https://claude.ai/cowork/cse_01UqqSrY74uU7sPzTMYb2ckb": 280,
@@ -2176,6 +2176,23 @@
       "notes": "",
       "sessions": [
         {
+          "t": "Logitech G Hub תוכנת עכבר",
+          "u": "https://claude.ai/chat/55068cc6-7496-4aff-9f30-d80833cb30bb",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-01T09:04:06.061898Z",
+          "c": "2026-12-01T09:00:25.838160Z"
+        },
+        {
+          "t": "משובי מועד חורף 26",
+          "u": "https://claude.ai/chat/40e9b3ba-d585-4b0c-87b5-56da74a09a49",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-01T09:03:12.943052Z",
+          "c": "2026-12-01T08:23:18.873479Z",
+          "wm": 25
+        },
+        {
           "t": "Psychometric EP kits quote for Info Plus",
           "u": "https://claude.ai/chat/b66c6109-d34c-42c5-8590-d632be6afa58",
           "st": "active",
@@ -2183,15 +2200,6 @@
           "ev": "2026-12-01T08:58:40.585719Z",
           "c": "2026-12-01T08:16:29.935925Z",
           "wm": 15
-        },
-        {
-          "t": "משובי מועד חורף 26",
-          "u": "https://claude.ai/chat/40e9b3ba-d585-4b0c-87b5-56da74a09a49",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-01T08:51:17.082749Z",
-          "c": "2026-12-01T08:23:18.873479Z",
-          "wm": 20
         },
         {
           "t": "Restroom breaks in Psychometric exam",
@@ -2592,29 +2600,21 @@
           "ev": "2026-11-22T06:10:10.891450Z",
           "c": "2026-11-22T06:00:21.193797Z",
           "wm": 5
-        },
-        {
-          "t": "טיוטה לתשובות",
-          "u": "https://claude.ai/chat/947e4bf2-e2f6-4477-a9cd-ee89539ee32a",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-11-21T19:23:22.715419Z",
-          "c": "2026-11-21T19:23:01.362201Z"
         }
       ],
       "usage": {
         "session": null,
         "weeklyAll": {
           "pct": 13,
-          "resetsAt": "2026-12-04T22:00:00.275409+00:00"
+          "resetsAt": "2026-12-04T22:00:00.521904+00:00"
         },
         "weeklyFable": {
-          "pct": 25,
-          "resetsAt": "2026-12-04T22:00:00.275582+00:00"
+          "pct": 26,
+          "resetsAt": "2026-12-04T22:00:00.522149+00:00"
         }
       },
-      "lastSyncAt": 1796115701263,
-      "updatedAt": 1796115701263,
+      "lastSyncAt": 1796116003656,
+      "updatedAt": 1796116003656,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01ED9Vui5nSzLtKWGZYTADwL": 25,
         "https://claude.ai/cowork/cse_013tbdQmroSq6fFEkRMmLnUg": 5,
@@ -2689,7 +2689,7 @@
         "https://claude.ai/chat/fe528eb4-71b1-4479-92c1-2f03cacf2f6d": 5,
         "https://claude.ai/chat/c361ac60-c75e-4318-8c9e-ecba9afea093": 55,
         "https://claude.ai/chat/fe6b01ba-587d-4064-bc98-f75d49b943d2": 25,
-        "https://claude.ai/chat/40e9b3ba-d585-4b0c-87b5-56da74a09a49": 20,
+        "https://claude.ai/chat/40e9b3ba-d585-4b0c-87b5-56da74a09a49": 25,
         "https://claude.ai/chat/b66c6109-d34c-42c5-8590-d632be6afa58": 15,
         "https://claude.ai/chat/716d1263-8d5f-4a63-954d-e7f527c70b76": 5
       }
@@ -3907,11 +3907,11 @@
       "by": "poller:local"
     },
     "fleet": {
-      "at": 1796115701263,
+      "at": 1796116003656,
       "by": "poller:local"
     },
     "accounts": {
-      "at": 1796115701263,
+      "at": 1796116003656,
       "by": "poller:local"
     },
     "booksPublished": {
