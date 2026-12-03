@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1796287731599,
+  "savedAt": 1796291931834,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1030,7 +1030,7 @@
         "06/06-13": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=44;t=02.12.2026 15:30;by=session-06 handoff",
         "06/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=390;t=01.12.2026 22:10;by=seed-20261201",
         "07/07-00": "tr=done;lay=done;op=no;fb=no;sw=unknown;fix=done;asm=done;pg=4;t=02.12.2026 16:55;by=פסיכו משולב - ספר 07 בעיות",
-        "07/07-01": "tr=done;lay=done;op=done;fb=done;sw=unknown;fix=done;asm=done;pg=98;t=02.12.2026 16:55;by=פסיכו משולב - ספר 07 בעיות",
+        "07/07-01": "tr=done;lay=partial;op=no;fb=no;sw=unknown;fix=done;asm=partial;pg=118;t=03.12.2026 11:59;by=פסיכו משולב - ספר 07 בעיות",
         "07/07-02": "tr=done;lay=done;op=done;fb=done;sw=unknown;fix=done;asm=done;pg=104;t=03.12.2026 01:15;by=פסיכו משולב - ספר 07 בעיות",
         "07/07-03": "tr=done;lay=done;op=no;fb=no;sw=unknown;fix=done;asm=done;pg=104;t=03.12.2026 01:15;by=פסיכו משולב - ספר 07 בעיות",
         "07/07-04": "tr=done;lay=done;op=done;fb=done;sw=unknown;fix=done;asm=done;pg=60;t=02.12.2026 16:55;by=פסיכו משולב - ספר 07 בעיות",
@@ -1063,14 +1063,21 @@
         "09/09-08": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=32;t=01.12.2026 22:10;by=seed-20261201",
         "09/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=278;t=01.12.2026 22:10;by=seed-20261201",
         "08/QUOTA": "qo=;qf=24.6;m=calibrating;to=12472671;tf=2918415",
-        "07/QUOTA": "qo=;qf=0;m=calibrating;to=5985628;tf=0",
+        "07/QUOTA": "qo=;qf=0;m=calibrating;to=6285628;tf=0",
         "06/QUOTA": "qo=18.5;qf=18.9;m=estimate;to=8264841;tf=2236148",
         "04/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "09/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
-        "03/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0"
+        "03/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
+        "21/21-01": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/21-02": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/21-03": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/21-04": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/21-05": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/21-06": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203"
       },
       "stages": {},
-      "updatedAt": 1796287731599,
+      "updatedAt": 1796291931834,
       "updatedBy": "poller:local"
     }
   ]
