@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "savedAt": 1796782917653,
+  "savedAt": 1796783234338,
   "savedBy": "poller:local",
   "accounts": [
     {
@@ -10,28 +10,31 @@
       "notes": "",
       "sessions": [
         {
-          "t": "מכתב מסירה ליסודות כמותי",
-          "u": "https://claude.ai/chat/c6466145-1e09-40e4-8584-62f6ec091bd9",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-09T02:19:01.070264Z",
-          "c": "2026-12-09T02:17:01.172791Z"
-        },
-        {
           "t": "מכתב מסירה יסודות כמותי א",
           "u": "https://claude.ai/chat/0e2e4561-2811-4536-b1bc-f3d5d18e8fc8",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-09T02:18:52.301949Z",
-          "c": "2026-12-09T02:16:53.971281Z"
+          "ev": "2026-12-09T02:23:29.520085Z",
+          "c": "2026-12-09T02:16:53.971281Z",
+          "wm": 5
         },
         {
           "t": "מכתב מסירה לספר תרשימים",
           "u": "https://claude.ai/chat/34a40f45-f3e8-4591-8499-a74365d6d33c",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-09T02:16:25.926253Z",
-          "c": "2026-12-09T02:16:25.557694Z"
+          "ev": "2026-12-09T02:22:26.517471Z",
+          "c": "2026-12-09T02:16:25.557694Z",
+          "wm": 5
+        },
+        {
+          "t": "מכתב מסירה ליסודות כמותי",
+          "u": "https://claude.ai/chat/c6466145-1e09-40e4-8584-62f6ec091bd9",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-09T02:20:29.187863Z",
+          "c": "2026-12-09T02:17:01.172791Z",
+          "wm": 5
         },
         {
           "t": "פסיכו: בדיקת אתר ואפיון",
@@ -52,33 +55,6 @@
           "wm": 65
         },
         {
-          "t": "EN-FBL-MAX",
-          "u": "https://claude.ai/chat/d7eb223e-58a5-4f95-ba69-b52778a2e602",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-11-26T22:13:06.761788Z",
-          "c": "2026-11-26T12:39:38.041227Z",
-          "wm": 100
-        },
-        {
-          "t": "EN-FBL-MED",
-          "u": "https://claude.ai/chat/b8d605c6-7afc-4430-ba0e-ca9844639f55",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-11-26T20:41:34.077550Z",
-          "c": "2026-11-26T12:38:27.585282Z",
-          "wm": 230
-        },
-        {
-          "t": "AR-FBL-MED",
-          "u": "https://claude.ai/chat/ec9f1226-2c9b-4784-9b13-43b6b8f2ae8e",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-11-26T16:49:38.099239Z",
-          "c": "2026-11-26T12:39:55.713667Z",
-          "wm": 70
-        },
-        {
           "t": "סקיל מילולי",
           "u": "https://claude.ai/cowork/cse_01XdiASZuTSKndwLkzd5UxqH",
           "st": "archived",
@@ -90,124 +66,6 @@
           "bd": "Elad_mini",
           "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a",
           "wm": 200
-        },
-        {
-          "t": "תצוגה ויזואלית של ערכות ספרים גדולות",
-          "u": "https://claude.ai/chat/60d70b0d-3440-4006-abbc-928b3c94c9e7",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-09-08T14:38:51.371555Z",
-          "c": "2026-09-08T13:35:25.128685Z"
-        },
-        {
-          "t": "מכתבי מסירה אחרונים",
-          "u": "https://claude.ai/cowork/cse_012YLqvFNNYKLpqbbiXP7fSj",
-          "st": "active",
-          "sb": "completed",
-          "ev": "2026-09-07T11:50:00.271313Z",
-          "c": "2026-09-07T11:47:19.021072Z",
-          "ws": "idle",
-          "tag": "remote",
-          "wm": 5
-        },
-        {
-          "t": "קמפוס - בעיות עברית - סגור",
-          "u": "https://claude.ai/cowork/cse_01Kp2vpn2GDyuRn7RCZFAyuy",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-09-03T10:22:28.655451Z",
-          "c": "2026-09-01T20:02:44.018307Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "9a9d7a72-e7e7-42ee-a319-790dfcf76f23",
-          "wm": 196
-        },
-        {
-          "t": "קמפוס - בעיות ערבית - סגור",
-          "u": "https://claude.ai/cowork/cse_01MMjMBCgMjkZYS9msNoaQri",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-09-03T05:50:08.959763Z",
-          "c": "2026-09-01T20:03:37.420135Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "9a9d7a72-e7e7-42ee-a319-790dfcf76f23",
-          "wm": 225
-        },
-        {
-          "t": "קמפוס - גיאומטריה - סגור",
-          "u": "https://claude.ai/cowork/cse_01EaMnyJW9RtjQRDbnrPceVr",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-09-03T02:41:50.807884Z",
-          "c": "2026-09-01T20:02:26.568157Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "9a9d7a72-e7e7-42ee-a319-790dfcf76f23",
-          "wm": 180
-        },
-        {
-          "t": "ספר קריאת מעטפות - הגהה ראשונית - סגור",
-          "u": "https://claude.ai/cowork/cse_01Qn1B2Akwo7zthAEv9N3R8Q",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-09-03T02:37:35.705750Z",
-          "c": "2026-09-01T20:03:18.337177Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a",
-          "wm": 260
-        },
-        {
-          "t": "M2_דשבורד - לאינפו - סגור",
-          "u": "https://claude.ai/cowork/cse_01RMaUTgxu91waQraEmyTXj7",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-09-02T23:51:23.228481Z",
-          "c": "2026-09-02T10:21:38.787644Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a",
-          "wm": 145
-        },
-        {
-          "t": "חיפוש סעיפים עם מחירי ספרים וסימולציות",
-          "u": "https://claude.ai/chat/18a57b51-f708-4f20-bc35-a6e5dcec02b1",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-08-31T08:56:35.449267Z",
-          "c": "2026-08-31T08:54:38.256223Z"
-        },
-        {
-          "t": "חומרי חשיבה מילולית - גרסאות מעודכנות",
-          "u": "https://claude.ai/cowork/cse_01CYbFxGcKzknHDpZqNC5jfh",
-          "st": "active",
-          "sb": "blocked",
-          "ev": "2026-08-29T05:46:43.831637Z",
-          "c": "2026-08-28T06:58:05.132692Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a",
-          "wm": 282
-        },
-        {
-          "t": "תיקייה ניקיון וארכיון",
-          "u": "https://claude.ai/cowork/cse_01ABj3Did6GZVqSNhqu1p46y",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-08-28T12:58:29.668782Z",
-          "c": "2026-08-28T06:56:01.231672Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a",
-          "wm": 60
         },
         {
           "t": "תיקוני הגהות קמפוס - סגור",
@@ -262,63 +120,6 @@
           "wm": 130
         },
         {
-          "t": "M_שיחת מנהל - יוזר M2 - סגור",
-          "u": "https://claude.ai/cowork/cse_01WikhQJXhwwwaXpU2Rk122p",
-          "st": "active",
-          "sb": "failed",
-          "ev": "2026-08-19T03:56:00.635933Z",
-          "c": "2026-08-06T08:45:13.489649Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Claude Desktop (Windows)",
-          "bdid": "66226904-b68c-4a61-ba4f-ff5fd6715da2",
-          "wm": 360
-        },
-        {
-          "t": "קריאת הוראות מקובץ בדרייב",
-          "u": "https://claude.ai/chat/74cb40cd-c4ac-4040-a6f2-5c19379a4e0c",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-08-15T23:50:15.740505Z",
-          "c": "2026-08-15T23:38:05.715812Z"
-        },
-        {
-          "t": "M_hibur - הגהה 2",
-          "u": "https://claude.ai/cowork/cse_014LbGbk86Si9aQQULWeDJDS",
-          "st": "active",
-          "sb": "blocked",
-          "ev": "2026-08-06T08:48:41.676863Z",
-          "c": "2026-08-05T14:24:26.357858Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Claude Desktop (Windows)",
-          "bdid": "66226904-b68c-4a61-ba4f-ff5fd6715da2"
-        },
-        {
-          "t": "M_hibur - הגהה 1",
-          "u": "https://claude.ai/cowork/cse_01K2dbLqvHvUN95Te5D1K8t1",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-08-05T14:24:59.111967Z",
-          "c": "2026-08-05T08:55:23.247076Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Claude Desktop (Windows)",
-          "bdid": "66226904-b68c-4a61-ba4f-ff5fd6715da2"
-        },
-        {
-          "t": "קודבוק אנלוגיות 1 - סגור",
-          "u": "https://claude.ai/cowork/cse_01DGp5zgC1XtCcyDDDYnrTP7",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-29T22:29:56.387839Z",
-          "c": "2026-07-29T10:27:50.509218Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Claude Desktop (Windows)",
-          "bdid": "66226904-b68c-4a61-ba4f-ff5fd6715da2"
-        },
-        {
           "t": "מנהל הבנת הנקרא 1 - סגור",
           "u": "https://claude.ai/cowork/cse_011QXswckQ7ybeXHBd5w1nCr",
           "st": "active",
@@ -331,232 +132,12 @@
           "bdid": "66226904-b68c-4a61-ba4f-ff5fd6715da2"
         },
         {
-          "t": "(שיחה ללא שם)",
-          "u": "https://claude.ai/chat/ec43e1d9-3fa5-4754-a3f6-47a61c5c875e",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-07-29T16:19:34.734172Z",
-          "c": "2026-07-29T16:19:34.734172Z"
-        },
-        {
-          "t": "קמפוס - הסרת מופעי אנגלית בסרטונים",
-          "u": "https://claude.ai/cowork/cse_012Je8sTsdnkghpgj4FWcq8y",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T22:50:10.138751Z",
-          "c": "2026-07-28T10:29:24.666468Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "הבנת הנקרא 2 - סגור",
-          "u": "https://claude.ai/cowork/cse_01N7NecjSpC3og6oEDpvC7yy",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T22:13:57.220447Z",
-          "c": "2026-07-28T15:13:50.706020Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פרוטוקול 2 - סגור",
-          "u": "https://claude.ai/cowork/cse_01Hs2UJ1p9f17JkKUdmZ5Syg",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T22:02:26.092111Z",
-          "c": "2026-07-28T19:31:51.591002Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פסיכו-כיס 3 - סגור",
-          "u": "https://claude.ai/cowork/cse_01NkSCecaw9msmYnfaTzYAJp",
-          "st": "active",
-          "sb": "blocked",
-          "ev": "2026-07-28T22:01:31.206447Z",
-          "c": "2026-07-28T21:48:44.307816Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פסיכו-כיס - 2 - סגור",
-          "u": "https://claude.ai/cowork/cse_014seSsDgBc5bfRtrFnZ7joB",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T21:41:36.490511Z",
-          "c": "2026-07-28T12:24:18.295676Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פתרון בשלבים",
-          "u": "https://claude.ai/chat/3b6a755b-a3a0-45d3-bfa3-bcefcbe050dd",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-07-28T19:27:04.170483Z",
-          "c": "2026-07-28T19:26:45.672782Z"
-        },
-        {
-          "t": "פרוטוקול 1 - סגור",
-          "u": "https://claude.ai/cowork/cse_0152GYueGLd9sA9W87KJPs2u",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T19:20:36.145647Z",
-          "c": "2026-07-28T12:55:43.615398Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "הבנת הנקרא 1 - סגור",
-          "u": "https://claude.ai/cowork/cse_01CdsGyUhwdQTcM2zaikc6CY",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T14:19:36.053023Z",
-          "c": "2026-07-28T10:06:33.357389Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פרוטוקול ניהול פרויקטים - סגור",
-          "u": "https://claude.ai/cowork/cse_017bf3yKECjoPf13EhHyBjb6",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T12:51:34.757631Z",
-          "c": "2026-07-28T09:13:09.475754Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "אנלוגיות - ניהול - סגור",
-          "u": "https://claude.ai/cowork/cse_01JTPYFag9M4TnW4C96cBNRF",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T12:32:19.104143Z",
-          "c": "2026-07-28T08:06:03.066914Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פסיכו-כיס 1 - סגור",
-          "u": "https://claude.ai/cowork/cse_01V3y2VdWHffs3VsKzbkp748",
-          "st": "active",
-          "sb": "blocked",
-          "ev": "2026-07-28T12:24:30.185279Z",
-          "c": "2026-07-27T08:26:23.747287Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "אנלוגיות פרוטוקול ארגון - סגור",
-          "u": "https://claude.ai/cowork/cse_01MLyuEe4pLfGhB1r6EWiWGd",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-28T08:23:51.441855Z",
-          "c": "2026-07-27T19:29:28.428946Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "פלאגין % שיחה - /88 - סגור",
-          "u": "https://claude.ai/cowork/cse_01LmbSrHomUTuoFJxgeGVo95",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-27T21:07:39.798799Z",
-          "c": "2026-07-27T19:44:16.522268Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "אנלוגיות - חידוד הנחיות ובקרה - סגור",
-          "u": "https://claude.ai/cowork/cse_01QSTjtP88zEQNSPy4YMquR4",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-27T20:16:25.603295Z",
-          "c": "2026-07-27T16:04:49.218708Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "ניהול פרויקט בקואורק - סגור",
-          "u": "https://claude.ai/cowork/cse_01NJdScooZt3WZyHaKamRCH2",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-27T19:43:23.633775Z",
-          "c": "2026-07-27T19:11:58.986645Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "אנלוגיות - יצירת ספרים - סגור",
-          "u": "https://claude.ai/cowork/cse_01M816onQPTzgkYTK7Hwij8N",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-27T19:24:14.911039Z",
-          "c": "2026-07-27T14:00:40.627545Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "אנלוגיות - ריכוז הגהות - סגור",
-          "u": "https://claude.ai/cowork/cse_01J9WxcoNKjhu6ckSsSdEgmM",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-27T18:50:32.421679Z",
-          "c": "2026-07-26T14:58:23.455589Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "ממשק צפייה וסינון אנלוגיות - סגור",
-          "u": "https://claude.ai/cowork/cse_015CqYPSeZB1JeTywvcHj74g",
-          "st": "active",
-          "sb": "review_ready",
-          "ev": "2026-07-27T17:35:51.609119Z",
-          "c": "2026-07-27T16:56:34.667666Z",
-          "ws": "idle",
-          "tag": "remote",
-          "bd": "Elad_mini",
-          "bdid": "add9c9a9-e570-41eb-90bd-88e5cc844b9a"
-        },
-        {
-          "t": "דשבורד קלוד - סגור",
-          "u": "https://claude.ai/cowork/cse_013U2M7hUjvN8CUDStXFMy1t",
-          "st": "active",
-          "sb": "blocked",
-          "ev": "2026-07-27T14:00:13.659647Z",
-          "c": "2026-07-27T11:23:20.656499Z",
+          "t": "Deploy scripts organization",
+          "u": "https://claude.ai/cowork/cse_01C7zPmdyS4fhQU4xx9DEtCv",
+          "st": "archived",
+          "sb": "completed",
+          "ev": "2026-07-27T11:57:25.080287Z",
+          "c": "2026-07-27T11:41:08.399298Z",
           "ws": "idle",
           "tag": "remote",
           "bd": "Elad_mini",
@@ -567,15 +148,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 55,
-          "resetsAt": "2026-12-09T05:59:59.559604+00:00"
+          "resetsAt": "2026-12-09T06:00:00.208814+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-09T05:59:59.559787+00:00"
+          "resetsAt": "2026-12-09T06:00:00.208976+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_015uGP22xVJ5XkUe485ZTFhF": 610,
         "https://claude.ai/cowork/cse_01WikhQJXhwwwaXpU2Rk122p": 360,
@@ -627,7 +208,10 @@
         "https://claude.ai/chat/d7eb223e-58a5-4f95-ba69-b52778a2e602": 100,
         "https://claude.ai/chat/5f3b2e8c-c72f-4650-9c67-cf04178deaba": 65,
         "https://claude.ai/chat/38aecb62-3453-49f1-9c10-f3583d08e3b6": 5,
-        "https://claude.ai/chat/61fdad22-a00e-4fd3-a1a4-c4fa62392817": 15
+        "https://claude.ai/chat/61fdad22-a00e-4fd3-a1a4-c4fa62392817": 15,
+        "https://claude.ai/chat/0e2e4561-2811-4536-b1bc-f3d5d18e8fc8": 5,
+        "https://claude.ai/chat/34a40f45-f3e8-4591-8499-a74365d6d33c": 5,
+        "https://claude.ai/chat/c6466145-1e09-40e4-8584-62f6ec091bd9": 5
       }
     },
     {
@@ -990,8 +574,8 @@
           "resetsAt": "2026-12-15T19:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01FGzwJWMkeh45swHYuRR5i2": 170,
         "https://claude.ai/cowork/cse_017XocR2xy7g1yKNgMgf7bMm": 365,
@@ -1055,15 +639,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 82,
-          "resetsAt": "2026-12-11T00:00:00.134402+00:00"
+          "resetsAt": "2026-12-11T00:00:00.224145+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-11T00:00:00.134535+00:00"
+          "resetsAt": "2026-12-11T00:00:00.224297+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01DQjDob4F5LdU6JzShT6XuK": 145,
         "https://claude.ai/cowork/cse_01KnUFDWC9KPqQbqavtdfDtM": 25,
@@ -1173,15 +757,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 0,
-          "resetsAt": "2026-12-13T03:59:59.922562+00:00"
+          "resetsAt": "2026-12-13T03:59:59.835039+00:00"
         },
         "weeklyFable": {
           "pct": 0,
           "resetsAt": "2026-12-13T04:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Ro4izbmWZDN8T5MTTrQMbJ": 231,
         "https://claude.ai/cowork/cse_01GgqzJ1vk5oaB3BFnTLSQsS": 40,
@@ -1383,8 +967,8 @@
           "resetsAt": "2026-12-15T12:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Az2nBjXGZujmMkA67FamCU": 410,
         "https://claude.ai/cowork/cse_01TLesX6QsoP8Y5nNsosNvew": 25,
@@ -1862,8 +1446,8 @@
           "resetsAt": "2026-12-14T03:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_012sMVj1MfrSYVpvrTLDt773": 225,
         "https://claude.ai/cowork/cse_015b6tJ1GJqSXWDeaZytucXe": 10,
@@ -1963,18 +1547,18 @@
           "u": "https://claude.ai/chat/17147b2c-793c-4308-80de-f10652759878",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-09T02:18:12.763711Z",
+          "ev": "2026-12-09T02:23:54.951924Z",
           "c": "2026-12-09T01:48:48.318158Z",
-          "wm": 8
+          "wm": 13
         },
         {
           "t": "ספר 06 אלגברה משולב",
           "u": "https://claude.ai/chat/2e212afc-9bfd-420d-9bbb-fb1c16c92e2f",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-09T02:16:21.878809Z",
+          "ev": "2026-12-09T02:22:34.202855Z",
           "c": "2026-12-09T01:48:32.950535Z",
-          "wm": 8
+          "wm": 13
         },
         {
           "t": "מנהל פסיכו משולב",
@@ -2046,16 +1630,16 @@
       "usage": {
         "session": null,
         "weeklyAll": {
-          "pct": 10,
-          "resetsAt": "2026-12-13T01:00:00.274142+00:00"
+          "pct": 13,
+          "resetsAt": "2026-12-13T00:59:59.601397+00:00"
         },
         "weeklyFable": {
-          "pct": 8,
-          "resetsAt": "2026-12-13T01:00:00.274326+00:00"
+          "pct": 12,
+          "resetsAt": "2026-12-13T00:59:59.601600+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01NsNk8AYShhiM6QVBLCQ9vK": 70,
         "https://claude.ai/cowork/cse_018bchSLS1JtBnd6WvPMJdCy": 605,
@@ -2144,8 +1728,8 @@
         "https://claude.ai/chat/1e262942-0d86-47ad-aef3-3ed1a9625800": 33,
         "https://claude.ai/chat/846a0ddc-afe1-40d1-8423-bfddf8815245": 75,
         "https://claude.ai/chat/8326fe7f-f1dc-485c-8528-b13de0730392": 16,
-        "https://claude.ai/chat/17147b2c-793c-4308-80de-f10652759878": 8,
-        "https://claude.ai/chat/2e212afc-9bfd-420d-9bbb-fb1c16c92e2f": 8
+        "https://claude.ai/chat/17147b2c-793c-4308-80de-f10652759878": 13,
+        "https://claude.ai/chat/2e212afc-9bfd-420d-9bbb-fb1c16c92e2f": 13
       }
     },
     {
@@ -2191,8 +1775,8 @@
           "resetsAt": "2026-12-15T09:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Dg4aaAG8CUzq2MVVL3nyEd": 75,
         "https://claude.ai/cowork/cse_01UqqSrY74uU7sPzTMYb2ckb": 280,
@@ -2741,15 +2325,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 2,
-          "resetsAt": "2026-12-11T21:59:59.531395+00:00"
+          "resetsAt": "2026-12-11T22:00:00.335686+00:00"
         },
         "weeklyFable": {
           "pct": 0,
           "resetsAt": "2026-12-11T22:00:00+00:00"
         }
       },
-      "lastSyncAt": 1796782917653,
-      "updatedAt": 1796782917653,
+      "lastSyncAt": 1796783234338,
+      "updatedAt": 1796783234338,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01ED9Vui5nSzLtKWGZYTADwL": 25,
         "https://claude.ai/cowork/cse_013tbdQmroSq6fFEkRMmLnUg": 5,
@@ -2849,7 +2433,7 @@
   ],
   "stamps": {
     "accounts": {
-      "at": 1796782917653,
+      "at": 1796783234338,
       "by": "poller:local"
     }
   }
