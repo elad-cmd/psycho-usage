@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1796786040057,
+  "savedAt": 1796786340321,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1010,7 +1010,7 @@
         "04/04-06": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=58;t=01.12.2026 22:10;by=seed-20261201",
         "04/04-07": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=26;t=01.12.2026 22:10;by=seed-20261201",
         "04/04-08": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=50;t=01.12.2026 22:10;by=seed-20261201",
-        "04/04-09": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=44;t=01.12.2026 22:10;by=seed-20261201",
+        "04/04-09": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=44;t=09.12.2026 05:19;by=auto-derive",
         "04/04-10": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=30;t=01.12.2026 22:10;by=seed-20261201",
         "04/04-11": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=24;t=01.12.2026 22:10;by=seed-20261201",
         "04/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=380;t=01.12.2026 22:10;by=seed-20261201",
@@ -1067,7 +1067,7 @@
         "06/QUOTA": "qo=;qf=18.9;m=calibrating;to=8845554;tf=2236148",
         "04/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "09/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
-        "03/QUOTA": "qo=1.9;qf=0;m=estimate;to=759826;tf=0",
+        "03/QUOTA": "qo=2.9;qf=0;m=estimate;to=1409099;tf=0",
         "21/21-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=208;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
         "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=204;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
         "21/21-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=222;t=09.12.2026 04:40;by=auto-derive",
@@ -1078,7 +1078,7 @@
         "21/QUOTA": "qo=8;qf=50;m=exact;to=2022447;tf=0"
       },
       "stages": {},
-      "updatedAt": 1796786040057,
+      "updatedAt": 1796786340321,
       "updatedBy": "poller:local"
     }
   ]
