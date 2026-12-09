@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1796800446980,
+  "savedAt": 1796800749750,
   "savedBy": "poller:local",
   "books": [
     {
@@ -994,7 +994,7 @@
         "03/03-04": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=36;t=01.12.2026 22:10;by=seed-20261201",
         "03/03-05": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=80;t=01.12.2026 22:10;by=seed-20261201",
         "03/03-06": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=98;t=09.12.2026 08:20;by=auto-derive",
-        "03/03-07": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=48;t=01.12.2026 22:10;by=seed-20261201",
+        "03/03-07": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=58;t=09.12.2026 09:11;by=auto-derive",
         "03/03-08": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=40;t=01.12.2026 22:10;by=seed-20261201",
         "03/03-09": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=60;t=01.12.2026 22:10;by=seed-20261201",
         "03/03-10": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=80;t=01.12.2026 22:10;by=seed-20261201",
@@ -1067,18 +1067,18 @@
         "06/QUOTA": "qo=;qf=18.9;m=calibrating;to=10343370;tf=2236148",
         "04/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "09/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
-        "03/QUOTA": "qo=9.9;qf=50.5;m=estimate;to=2335920;tf=92258",
+        "03/QUOTA": "qo=10.2;qf=51;m=estimate;to=2335920;tf=92258",
         "21/21-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=208;t=09.12.2026 09:11;by=סוכן 8",
-        "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=204;t=09.12.2026 09:04;by=סוכן 8",
+        "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=204;t=09.12.2026 09:19;by=סוכן 8",
         "21/21-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=222;t=09.12.2026 05:42;by=סוכן 8",
         "21/21-04": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=212;t=09.12.2026 08:44;by=סוכן 8",
         "21/21-05": "tr=done;lay=done;op=partial;fb=partial;sw=done;fix=partial;asm=partial;pg=238;t=09.12.2026 09:14;by=auto-derive",
         "21/21-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=232;t=09.12.2026 09:07;by=סוכן 12",
         "21/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
-        "21/QUOTA": "qo=19.5;qf=50.5;m=exact;to=2022447;tf=0"
+        "21/QUOTA": "qo=20;qf=51;m=exact;to=2022447;tf=0"
       },
       "stages": {},
-      "updatedAt": 1796800446980,
+      "updatedAt": 1796800749750,
       "updatedBy": "poller:local"
     }
   ]
