@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1796784238816,
+  "savedAt": 1796784538652,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1053,7 +1053,7 @@
         "08/08-10": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=72;t=03.12.2026 02:25;by=פסיכו משולב - ספר 08 גיאומטריה",
         "08/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=partial;pg=762;t=03.12.2026 02:25;by=פסיכו משולב - ספר 08 גיאומטריה",
         "09/09-00": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=4;t=01.12.2026 22:10;by=seed-20261201",
-        "09/09-01": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=37;t=01.12.2026 22:10;by=seed-20261201",
+        "09/09-01": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=37;t=09.12.2026 04:48;by=auto-derive",
         "09/09-02": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=30;t=01.12.2026 22:10;by=seed-20261201",
         "09/09-03": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=35;t=01.12.2026 22:10;by=seed-20261201",
         "09/09-04": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=38;t=01.12.2026 22:10;by=seed-20261201",
@@ -1067,7 +1067,7 @@
         "06/QUOTA": "qo=;qf=18.9;m=calibrating;to=8528623;tf=2236148",
         "04/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "09/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
-        "03/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
+        "03/QUOTA": "qo=0.9;qf=0;m=estimate;to=445256;tf=0",
         "21/21-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=208;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
         "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=204;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
         "21/21-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=222;t=09.12.2026 04:40;by=auto-derive",
@@ -1078,7 +1078,7 @@
         "21/QUOTA": "qo=6;qf=50;m=exact;to=2022447;tf=0"
       },
       "stages": {},
-      "updatedAt": 1796784238815,
+      "updatedAt": 1796784538652,
       "updatedBy": "poller:local"
     }
   ]
