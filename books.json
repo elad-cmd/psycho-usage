@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1796582334232,
+  "savedAt": 1796782146328,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1068,17 +1068,17 @@
         "04/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "09/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "03/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
-        "21/21-01": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=208;t=03.12.2026 15:22;by=build-agent-sims-20261203",
-        "21/21-02": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=204;t=03.12.2026 16:18;by=build-agent-sim2-20261203",
-        "21/21-03": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=222;t=03.12.2026 18:08;by=build-agent-sim3-20261203",
-        "21/21-04": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=212;t=03.12.2026 20:16;by=build-agent-sim4-20261203",
-        "21/21-05": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
-        "21/21-06": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
+        "21/21-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=208;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
+        "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=204;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
+        "21/21-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=222;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
+        "21/21-04": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=212;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
+        "21/21-05": "tr=done;lay=done;op=partial;fb=partial;sw=done;fix=partial;asm=partial;pg=238;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
+        "21/21-06": "tr=done;lay=done;op=partial;fb=partial;sw=done;fix=no;asm=partial;pg=232;t=09.12.2026 04:15;by=מנהל פסיכו משולב",
         "21/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=;t=03.12.2026 12:01;by=seed-manager-20261203",
         "21/QUOTA": "qo=4;qf=50;m=exact;to=2022447;tf=0"
       },
       "stages": {},
-      "updatedAt": 1796582334232,
+      "updatedAt": 1796782146328,
       "updatedBy": "poller:local"
     }
   ]
