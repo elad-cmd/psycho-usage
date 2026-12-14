@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1797254330049,
+  "savedAt": 1797255529349,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1068,13 +1068,13 @@
         "04/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "09/QUOTA": "qo=;qf=;m=calibrating;to=0;tf=0",
         "03/QUOTA": "qo=53.7;qf=100;m=estimate;to=20514745;tf=4975554",
-        "21/21-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=208;t=14.12.2026 12:26;by=status-update-agent-20261214 final v28 - verify 0 FAIL - in ",
-        "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=200;t=14.12.2026 12:26;by=status-update-agent-20261214 final v28 - verify 0 FAIL - in ",
-        "21/21-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=216;t=14.12.2026 12:26;by=status-update-agent-20261214 final v35 - verify 0 FAIL - in ",
-        "21/21-04": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=210;t=14.12.2026 15:21;by=auto-derive",
-        "21/21-05": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=232;t=14.12.2026 12:26;by=status-update-agent-20261214 final v37 - verify 0 FAIL - in ",
-        "21/21-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=236;t=14.12.2026 12:26;by=status-update-agent-20261214 final v25 - verify 0 FAIL - in ",
-        "21/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=done;pg=;t=14.12.2026 12:26;by=status-update-agent-20261214 all six final - in proofing awa",
+        "21/21-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=208;t=14.12.2026 15:37;by=fix-after-blind-20261214 final v29 - verify 0 FAIL - eye-che",
+        "21/21-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=200;t=14.12.2026 15:37;by=fix-after-blind-20261214 final v29 - verify 0 FAIL - eye-che",
+        "21/21-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=216;t=14.12.2026 15:37;by=fix-after-blind-20261214 final v37 - verify 0 FAIL - eye-che",
+        "21/21-04": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=212;t=14.12.2026 15:37;by=fix-after-blind-20261214 final v37 - verify 0 FAIL - eye-che",
+        "21/21-05": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=232;t=14.12.2026 15:37;by=fix-after-blind-20261214 final v38 - verify 0 FAIL - eye-che",
+        "21/21-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=236;t=14.12.2026 15:37;by=fix-after-blind-20261214 final v26 - verify 0 FAIL - eye-che",
+        "21/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=done;pg=;t=14.12.2026 15:37;by=fix-after-blind-20261214 all six final after blind QA fixes ",
         "21/QUOTA": "qo=60;qf=100;m=exact;to=2022447;tf=0",
         "11/11-00": "tr=done;lay=no;op=no;fb=no;sw=no;fix=no;asm=no;pg=16;t=14.12.2026 02:04;by=manager-book11",
         "11/11-01": "tr=done;lay=done;op=no;fb=no;sw=no;fix=no;asm=no;pg=40;t=14.12.2026 06:37;by=manager-book11",
@@ -1112,7 +1112,7 @@
         "13/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=334;t=14.12.2026 00:40;by=stage0-20261214"
       },
       "stages": {},
-      "updatedAt": 1797254330049,
+      "updatedAt": 1797255529349,
       "updatedBy": "poller:local"
     }
   ]
