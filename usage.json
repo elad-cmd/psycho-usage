@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "savedAt": 1797236197144,
+  "savedAt": 1797236495895,
   "savedBy": "poller:local",
   "accounts": [
     {
@@ -118,15 +118,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 94,
-          "resetsAt": "2026-12-16T06:00:00.468066+00:00"
+          "resetsAt": "2026-12-16T05:59:59.590143+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-16T06:00:00.468220+00:00"
+          "resetsAt": "2026-12-16T05:59:59.590318+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_015uGP22xVJ5XkUe485ZTFhF": 610,
         "https://claude.ai/cowork/cse_01WikhQJXhwwwaXpU2Rk122p": 360,
@@ -542,15 +542,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 0,
-          "resetsAt": "2026-12-15T19:00:00.251188+00:00"
+          "resetsAt": "2026-12-15T18:59:59.645974+00:00"
         },
         "weeklyFable": {
           "pct": 0,
           "resetsAt": "2026-12-15T19:00:00+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01FGzwJWMkeh45swHYuRR5i2": 170,
         "https://claude.ai/cowork/cse_017XocR2xy7g1yKNgMgf7bMm": 365,
@@ -741,15 +741,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 4,
-          "resetsAt": "2026-12-20T03:59:59.612051+00:00"
+          "resetsAt": "2026-12-20T04:00:00.022971+00:00"
         },
         "weeklyFable": {
           "pct": 8,
-          "resetsAt": "2026-12-20T03:59:59.612229+00:00"
+          "resetsAt": "2026-12-20T04:00:00.023134+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Ro4izbmWZDN8T5MTTrQMbJ": 231,
         "https://claude.ai/cowork/cse_01GgqzJ1vk5oaB3BFnTLSQsS": 40,
@@ -819,64 +819,57 @@
       "notes": "",
       "sessions": [
         {
+          "t": "משולב 03",
+          "u": "https://claude.ai/chat/d7059afc-5562-48b7-b48f-04acabf56c20",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-14T08:18:45.499272Z",
+          "c": "2026-12-14T00:23:37.367596Z",
+          "wm": 145
+        },
+        {
           "t": "החלת הכרעות 13.12 בסימולציות",
           "u": "https://claude.ai/chat/bdf14411-97bb-496d-815d-e5ce76f0ce80",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-14T08:13:49.973597Z",
-          "c": "2026-12-14T08:13:49.630104Z"
+          "ev": "2026-12-14T08:18:21.404729Z",
+          "c": "2026-12-14T08:13:49.630104Z",
+          "wm": 5
+        },
+        {
+          "t": "פסיכו משולב ספר 09 תרשימים",
+          "u": "https://claude.ai/chat/4449e857-3188-4dfb-bcbf-b9d8c7038c82",
+          "st": "active",
+          "kind": "chat",
+          "ev": "2026-12-14T08:16:44.993508Z",
+          "c": "2026-12-14T08:16:44.652700Z"
         },
         {
           "t": "משולב 04",
           "u": "https://claude.ai/chat/5d7060aa-f4e0-4e47-b66e-5ec7898475ec",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-14T08:13:41.560902Z",
+          "ev": "2026-12-14T08:16:02.750496Z",
           "c": "2026-12-14T00:24:27.631408Z",
-          "wm": 195
-        },
-        {
-          "t": "Simulations and summary",
-          "u": "https://claude.ai/chat/718e412d-808e-499d-85cf-061a536d25cc",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-14T08:12:11.134409Z",
-          "c": "2026-12-14T06:47:14.897336Z",
-          "wm": 45
+          "wm": 200
         },
         {
           "t": "עדכון חוברת פסיכו-אינפו",
           "u": "https://claude.ai/chat/329b6d05-390c-4b6a-af34-32db50cfeff7",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-14T08:03:03.452930Z",
-          "c": "2026-12-14T08:03:03.132075Z"
-        },
-        {
-          "t": "משולב 09",
-          "u": "https://claude.ai/chat/1e4a766f-5910-418a-b7e8-d446256caa45",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-14T08:02:37.297653Z",
-          "c": "2026-12-14T00:24:17.390557Z",
-          "wm": 165
+          "ev": "2026-12-14T08:15:46.455184Z",
+          "c": "2026-12-14T08:03:03.132075Z",
+          "wm": 5
         },
         {
           "t": "דוח תיקונים לאתר",
           "u": "https://claude.ai/chat/f4b2cc07-f966-4bb3-b71f-066cd727730e",
           "st": "active",
           "kind": "chat",
-          "ev": "2026-12-14T07:57:15.285171Z",
-          "c": "2026-12-14T07:57:14.999821Z"
-        },
-        {
-          "t": "משולב 03",
-          "u": "https://claude.ai/chat/d7059afc-5562-48b7-b48f-04acabf56c20",
-          "st": "active",
-          "kind": "chat",
-          "ev": "2026-12-14T06:51:43.576663Z",
-          "c": "2026-12-14T00:23:37.367596Z",
-          "wm": 140
+          "ev": "2026-12-14T08:14:47.525146Z",
+          "c": "2026-12-14T07:57:14.999821Z",
+          "wm": 5
         },
         {
           "t": "סקיל כמותי - סגור",
@@ -1005,16 +998,16 @@
       "usage": {
         "session": null,
         "weeklyAll": {
-          "pct": 72,
-          "resetsAt": "2026-12-15T12:00:00.387672+00:00"
+          "pct": 73,
+          "resetsAt": "2026-12-15T11:59:59.611315+00:00"
         },
         "weeklyFable": {
-          "pct": 87,
-          "resetsAt": "2026-12-15T12:00:00.387815+00:00"
+          "pct": 88,
+          "resetsAt": "2026-12-15T11:59:59.611477+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Az2nBjXGZujmMkA67FamCU": 410,
         "https://claude.ai/cowork/cse_01TLesX6QsoP8Y5nNsosNvew": 25,
@@ -1093,10 +1086,13 @@
         "https://claude.ai/chat/351c0d48-1151-4957-bd17-941c1d8e66f1": 30,
         "https://claude.ai/chat/7a803df8-11ca-449c-8ebc-7555d73d3406": 15,
         "https://claude.ai/chat/2c3f20e6-208d-47bb-80d8-0695670ab675": 85,
-        "https://claude.ai/chat/d7059afc-5562-48b7-b48f-04acabf56c20": 140,
-        "https://claude.ai/chat/5d7060aa-f4e0-4e47-b66e-5ec7898475ec": 195,
+        "https://claude.ai/chat/d7059afc-5562-48b7-b48f-04acabf56c20": 145,
+        "https://claude.ai/chat/5d7060aa-f4e0-4e47-b66e-5ec7898475ec": 200,
         "https://claude.ai/chat/1e4a766f-5910-418a-b7e8-d446256caa45": 165,
-        "https://claude.ai/chat/718e412d-808e-499d-85cf-061a536d25cc": 45
+        "https://claude.ai/chat/718e412d-808e-499d-85cf-061a536d25cc": 45,
+        "https://claude.ai/chat/bdf14411-97bb-496d-815d-e5ce76f0ce80": 5,
+        "https://claude.ai/chat/329b6d05-390c-4b6a-af34-32db50cfeff7": 5,
+        "https://claude.ai/chat/f4b2cc07-f966-4bb3-b71f-066cd727730e": 5
       }
     },
     {
@@ -1522,8 +1518,8 @@
           "resetsAt": "2026-12-21T03:00:00+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_012sMVj1MfrSYVpvrTLDt773": 225,
         "https://claude.ai/cowork/cse_015b6tJ1GJqSXWDeaZytucXe": 10,
@@ -1693,15 +1689,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 3,
-          "resetsAt": "2026-12-20T01:00:00.095851+00:00"
+          "resetsAt": "2026-12-20T00:59:59.766400+00:00"
         },
         "weeklyFable": {
           "pct": 5,
-          "resetsAt": "2026-12-20T01:00:00.096089+00:00"
+          "resetsAt": "2026-12-20T00:59:59.766581+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01NsNk8AYShhiM6QVBLCQ9vK": 70,
         "https://claude.ai/cowork/cse_018bchSLS1JtBnd6WvPMJdCy": 605,
@@ -1890,15 +1886,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 100,
-          "resetsAt": "2026-12-15T09:00:00.213935+00:00"
+          "resetsAt": "2026-12-15T08:59:59.909072+00:00"
         },
         "weeklyFable": {
           "pct": 100,
-          "resetsAt": "2026-12-15T09:00:00.214096+00:00"
+          "resetsAt": "2026-12-15T08:59:59.909299+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01Dg4aaAG8CUzq2MVVL3nyEd": 75,
         "https://claude.ai/cowork/cse_01UqqSrY74uU7sPzTMYb2ckb": 280,
@@ -2454,15 +2450,15 @@
         "session": null,
         "weeklyAll": {
           "pct": 69,
-          "resetsAt": "2026-12-18T21:59:59.839414+00:00"
+          "resetsAt": "2026-12-18T21:59:59.513999+00:00"
         },
         "weeklyFable": {
           "pct": 75,
-          "resetsAt": "2026-12-18T21:59:59.839567+00:00"
+          "resetsAt": "2026-12-18T21:59:59.514151+00:00"
         }
       },
-      "lastSyncAt": 1797236197144,
-      "updatedAt": 1797236197144,
+      "lastSyncAt": 1797236495895,
+      "updatedAt": 1797236495895,
       "wmMemo": {
         "https://claude.ai/cowork/cse_01ED9Vui5nSzLtKWGZYTADwL": 25,
         "https://claude.ai/cowork/cse_013tbdQmroSq6fFEkRMmLnUg": 5,
@@ -2582,7 +2578,7 @@
   ],
   "stamps": {
     "accounts": {
-      "at": 1797236197144,
+      "at": 1797236495895,
       "by": "poller:local"
     }
   }
