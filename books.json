@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1797215929485,
+  "savedAt": 1797216228336,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1052,7 +1052,7 @@
         "08/08-09": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=44;t=13.12.2026 16:55;by=auto-derive",
         "08/08-10": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=72;t=13.12.2026 16:55;by=auto-derive",
         "08/ALL": "tr=;lay=;op=;fb=;sw=;fix=done;asm=done;pg=762;t=13.12.2026 16:55;by=auto-derive",
-        "09/09-00": "tr=done;lay=done;op=no;fb=no;sw=no;fix=done;asm=partial;pg=3;t=14.12.2026 04:15;by=auto-derive",
+        "09/09-00": "tr=done;lay=done;op=no;fb=no;sw=no;fix=done;asm=assembled-v1-3variants;pg=3;t=14.12.2026 04:50;by=agent-book09-final-assembly",
         "09/09-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=37;t=14.12.2026 04:15;by=auto-derive",
         "09/09-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=30;t=14.12.2026 04:15;by=auto-derive",
         "09/09-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=35;t=14.12.2026 04:15;by=auto-derive",
@@ -1061,7 +1061,7 @@
         "09/09-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done-v5-closed-variants-in-queue-620-621;asm=partial;pg=34;t=14.12.2026 04:15;by=auto-derive",
         "09/09-07": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=36;t=14.12.2026 04:15;by=auto-derive",
         "09/09-08": "tr=done;lay=done;op=done;fb=waiting-16.12;sw=done;fix=done;asm=partial;pg=30;t=14.12.2026 04:15;by=auto-derive",
-        "09/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=partial;pg=278;t=14.12.2026 04:15;by=auto-derive",
+        "09/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=assembled-v1-3variants-544pp-eye-pending;pg=278;t=14.12.2026 04:50;by=agent-book09-final-assembly",
         "08/QUOTA": "qo=;qf=27.7;m=calibrating;to=17458503;tf=2918415",
         "07/QUOTA": "qo=;qf=0;m=calibrating;to=6285628;tf=0",
         "06/QUOTA": "qo=;qf=21.3;m=calibrating;to=10343370;tf=2236148",
@@ -1112,7 +1112,7 @@
         "13/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=334;t=14.12.2026 00:40;by=stage0-20261214"
       },
       "stages": {},
-      "updatedAt": 1797215929485,
+      "updatedAt": 1797216228336,
       "updatedBy": "poller:local"
     }
   ]
