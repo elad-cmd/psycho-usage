@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1797223128552,
+  "savedAt": 1797223428571,
   "savedBy": "poller:local",
   "books": [
     {
@@ -1060,7 +1060,7 @@
         "09/09-05": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=partial;pg=32;t=14.12.2026 04:15;by=auto-derive",
         "09/09-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done-v5-closed-variants-in-queue-620-621;asm=partial;pg=34;t=14.12.2026 04:15;by=auto-derive",
         "09/09-07": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=36;t=14.12.2026 04:15;by=auto-derive",
-        "09/09-08": "tr=done;lay=done;op=done;fb=waiting-16.12;sw=done;fix=done;asm=partial;pg=30;t=14.12.2026 04:15;by=auto-derive",
+        "09/09-08": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=30;t=14.12.2026 07:05;by=u08-fable2",
         "09/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=assembled-v1-3variants-544pp-eye-pending;pg=278;t=14.12.2026 04:50;by=agent-book09-final-assembly",
         "08/QUOTA": "qo=;qf=27.7;m=calibrating;to=17458503;tf=2918415",
         "07/QUOTA": "qo=;qf=0;m=calibrating;to=6285628;tf=0",
@@ -1095,7 +1095,7 @@
         "12/12-06": "tr=done;lay=partial;op=done;fb=partial;sw=done;fix=done;asm=no;pg=42;t=14.12.2026 05:40;by=b12-manager",
         "12/12-07": "tr=done;lay=partial;op=done;fb=no;sw=done;fix=done;asm=no;pg=42;t=14.12.2026 05:55;by=b12-manager",
         "12/12-08": "tr=done;lay=partial;op=done;fb=no;sw=done;fix=done;asm=no;pg=30;t=14.12.2026 06:20;by=b12-manager",
-        "12/12-09": "tr=done;lay=partial;op=done;fb=no;sw=done;fix=partial;asm=no;pg=46;t=14.12.2026 06:30;by=b12-manager",
+        "12/12-09": "tr=done;lay=partial;op=done;fb=no;sw=done;fix=done;asm=no;pg=46;t=14.12.2026 06:45;by=b12-manager",
         "12/12-10": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=46;t=14.12.2026 04:55;by=b12-manager",
         "12/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=382;t=14.12.2026 04:55;by=b12-manager",
         "13/13-00": "tr=done;lay=partial;op=no;fb=no;sw=no;fix=no;asm=no;pg=10;t=14.12.2026 04:01;by=build-13-00 HE-EN_v5 eye-checked; autocheck pending",
@@ -1112,7 +1112,7 @@
         "13/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=334;t=14.12.2026 00:40;by=stage0-20261214"
       },
       "stages": {},
-      "updatedAt": 1797223128552,
+      "updatedAt": 1797223428571,
       "updatedBy": "poller:local"
     }
   ]
