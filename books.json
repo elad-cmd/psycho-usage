@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "savedAt": 1797349130943,
+  "savedAt": 1797349730953,
   "savedBy": "poller:local",
   "books": [
     {
@@ -990,13 +990,13 @@
         "03/03-00": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=5;t=15.12.2026 17:01;by=MEAS3-20261215 (מדידה: ייצוא 0193 של v3 (ו-0194 EN v3) - עוב",
         "03/03-01": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=no;pg=52;t=15.12.2026 16:57;by=MEAS3-20261215 (מדידה: ייצוא 0249 של v20 - עובר ; 52 עמ' ; 0",
         "03/03-02": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=80;t=15.12.2026 17:01;by=MEAS3-20261215 (מדידה: ייצוא 0191 של v10 - עובר ; PASS בכלי ",
-        "03/03-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=54;t=15.12.2026 17:17;by=MEAS3-20261215 (מדידה: ייצוא 0250 של v12 - לא עובר: 55 עמ'",
+        "03/03-03": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=54;t=15.12.2026 17:48;by=MEAS3-20261215 (מדידה: ייצוא 0255 של v13 - מבנה עובר (54 עמ'",
         "03/03-04": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=no;pg=36;t=14.12.2026 00:11;by=b03-FA",
         "03/03-05": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=80;t=15.12.2026 17:01;by=MEAS3-20261215 (מדידה: ייצוא 0189 של v12 (export-src d5f943c",
         "03/03-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=96;t=15.12.2026 17:20;by=MEAS3-20261215 (מדידה: ייצוא 0246 של v9 - לא עובר: 11 זוגות ",
         "03/03-07": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=no;pg=54;t=15.12.2026 17:01;by=MEAS3-20261215 (מדידה: ייצוא 0192 של v16 (export-src 7a5a614",
         "03/03-08": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=no;pg=52;t=14.12.2026 09:55;by=MEAS2-20261214 (מדידה: ייצוא 0187 של v16 - עובר ; 52 עמ' כמת",
-        "03/03-09": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=82;t=15.12.2026 17:25;by=MEAS3-20261215 (מדידה: ייצוא 0251 של v8 - מבנה תקין (82 עמ'",
+        "03/03-09": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=82;t=15.12.2026 17:50;by=MEAS3-20261215 (03-09 v10 = v8 + 4 ריפודים עבריים בעמ' 256 (",
         "03/03-10": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=98;t=15.12.2026 17:20;by=MEAS3-20261215 (מדידה: ייצוא 0236 של v6 - לא עובר: תשובה 8 ע",
         "03/03-11": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=76;t=15.12.2026 17:12;by=MEAS3-20261215 (מדידה: ייצוא 0233 של v5 - עובר ; 76 עמ' ; 0 ",
         "03/03-12": "tr=done;lay=done;op=done;fb=done;sw=done;fix=partial;asm=no;pg=76;t=15.12.2026 17:12;by=MEAS3-20261215 (מדידה: ייצוא 0235 של v5 - לא עובר: 22 זוגות ",
@@ -1060,7 +1060,7 @@
         "09/09-05": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=32;t=15.12.2026 17:37;by=פסיכו משולב - ספר 09 - היפוך טבלאות: 05 HE-EN_v8 (תרשים 12 מ",
         "09/09-06": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=34;t=15.12.2026 17:32;by=פסיכו משולב - ספר 09 - היפוך טבלאות: 06 HE-EN_v7 (תרשימים 21",
         "09/09-07": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=36;t=15.12.2026 17:41;by=פסיכו משולב - ספר 09 - היפוך טבלאות: 07 HE-EN_v6 (תרשימים 29",
-        "09/09-08": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=done;pg=30;t=14.12.2026 10:20;by=פסיכו משולב - ספר 09 תרשימים (v3: עמוד ריק בראש + תיקונים זע",
+        "09/09-08": "tr=done;lay=done;op=done;fb=done;sw=done;fix=done;asm=partial;pg=30;t=15.12.2026 17:52;by=פסיכו משולב - ספר 09 - היפוך טבלאות: 08 HE-EN_v8 (תרשימים 40",
         "09/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=partial;pg=278;t=14.12.2026 10:20;by=פסיכו משולב - ספר 09 תרשימים (v3: עמוד ריק בראש + תיקונים זע",
         "08/QUOTA": "qo=;qf=30.3;m=calibrating;to=17458503;tf=2918415",
         "07/QUOTA": "qo=;qf=0;m=calibrating;to=6285628;tf=0",
@@ -1112,7 +1112,7 @@
         "13/ALL": "tr=;lay=;op=;fb=;sw=;fix=;asm=no;pg=334;t=14.12.2026 00:40;by=stage0-20261214"
       },
       "stages": {},
-      "updatedAt": 1797349130943,
+      "updatedAt": 1797349730953,
       "updatedBy": "poller:local"
     }
   ]
